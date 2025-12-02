@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35506.116 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Torneos.Modelos", "Torneos.Modelos.csproj", "{B5FD6EDD-EDA9-4A39-BDEB-3C8E863A5497}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Torneos", "..\Torneos\Torneos.csproj", "{5D80E099-6153-493F-9AA2-F4096981329F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TorneosConsoleClient", "..\TorneosConsoleClient\TorneosConsoleClient.csproj", "{59B2C269-5B82-4F97-AFE2-03B535064705}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Torneos.Servicios", "..\Torneos.Servicios\Torneos.Servicios.csproj", "{728EC776-4963-4A3C-86BC-3002150CEE72}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B5FD6EDD-EDA9-4A39-BDEB-3C8E863A5497}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5FD6EDD-EDA9-4A39-BDEB-3C8E863A5497}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5FD6EDD-EDA9-4A39-BDEB-3C8E863A5497}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5FD6EDD-EDA9-4A39-BDEB-3C8E863A5497}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D80E099-6153-493F-9AA2-F4096981329F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D80E099-6153-493F-9AA2-F4096981329F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D80E099-6153-493F-9AA2-F4096981329F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D80E099-6153-493F-9AA2-F4096981329F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59B2C269-5B82-4F97-AFE2-03B535064705}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59B2C269-5B82-4F97-AFE2-03B535064705}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59B2C269-5B82-4F97-AFE2-03B535064705}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59B2C269-5B82-4F97-AFE2-03B535064705}.Release|Any CPU.Build.0 = Release|Any CPU
+		{728EC776-4963-4A3C-86BC-3002150CEE72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{728EC776-4963-4A3C-86BC-3002150CEE72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{728EC776-4963-4A3C-86BC-3002150CEE72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{728EC776-4963-4A3C-86BC-3002150CEE72}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
